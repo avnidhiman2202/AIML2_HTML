@@ -1,0 +1,62 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    color: orange;
+}
+
+.menu a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.menu a:hover {
+    background-color: gray;
+}
+
+.buttons button {
+    padding: 8px 15px;
+    background-color: orange;
+    border: none;
+    margin: 3px;
+}
+
+.content {
+    text-align: center;
+    padding: 50px;
+}
+
+/* Tablet and Mobile View */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .menu {
+        margin: 10px;
+    }
+
+    .menu a {
+        display: block;
+        text-align: center;
+    }
+
+    .buttons {
+        margin: 10px;
+    }
+}
